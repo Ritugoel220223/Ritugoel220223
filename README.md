@@ -34,6 +34,26 @@ I am interested in opportunities across Biotechnology, R&D, Data Analytics and M
 
 📊 Data Analytics & Technical Skills
 
+## 🛠️ My Skills & Technologies
+
+### 🧬 Biotechnology & Research
+![Biotechnology](https://img.shields.io/badge/Biotechnology-Research-green?style=for-the-badge)
+![Life Sciences](https://img.shields.io/badge/Life_Sciences-Research-blue?style=for-the-badge)
+![R&D](https://img.shields.io/badge/R%26D-Experience-purple?style=for-the-badge)
+
+### 📊 Data Analytics
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![KNIME](https://img.shields.io/badge/KNIME-00A3E0?style=for-the-badge)
+
+### 🤖 Machine Learning & Data Science
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+
 Category| Tools & Skills
 Programming| Python
 Database| SQL
