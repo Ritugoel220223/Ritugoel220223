@@ -1,87 +1,102 @@
-![logo](https://img.freepik.com/free-vector/gradient-devops-illustration_23-2149370940.jpg?semt=ais_hybrid&w=740&q=80)
+👋 Hi, I'm Ritu Goel!
 
-<h1 align="center">Hi 👋, I'm Ritu</h1>
-<h3 align="center">Passionate Developer | JavaScript | React JS | Machine Learning Enthusiast</h3>
+🧬 Biotechnology Professional | 📊 Data Analytics | 🔬 Research & Development
 
-<img align="right" alt="coding" width="400" src="https://media1.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+Combining scientific knowledge, research experience and data-driven problem-solving.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Ritugoel220223&label=Profile%20views&color=0e75b6&style=flat" alt="Ritu" />
-</p>
+---
 
-## 💫 About Me:
-- 🌱 I’m currently learning **JavaScript, React JS, and Machine Learning with Python**
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/)
-- 📫 How to reach me: **ritugarg331@gmail.com**
+👩‍🔬 About Me
 
-## 🌐 Socials:
-<p align="left">
-  <a href="https://www.linkedin.com/in/" target="_blank">
-    <img align="center"
-         src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-         alt="Ritu"
-         height="30"
-         width="40" />
-  </a>
-</p>
+I am a Biotechnology postgraduate with professional experience in Research & Development and additional training in Data Analytics.
 
-# 🎃 Languages and Tools:
+My professional journey combines scientific research, analytical thinking and technical skills. I enjoy exploring scientific and business datasets, identifying patterns, solving problems and presenting meaningful insights.
 
-<p align="left">
+I am interested in opportunities across Biotechnology, R&D, Data Analytics and MIS.
 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"
-      alt="c"
-      width="40"
-      height="40"/>
-  </a>
+- 🎓 MSc Biotechnology – Banasthali Vidyapith
+- 🧪 3 years of R&D experience – J. Mitra & Co. Pvt. Ltd.
+- 📊 Data Analytics Certification – Intellipaat
+- 💻 Data Analyst Internship – Intellipaat
+- 📍 Pune, Maharashtra, India
+- 🎯 Open to Biotechnology and Data Analytics opportunities
 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg"
-      alt="cplusplus"
-      width="40"
-      height="40"/>
-  </a>
+---
 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-      alt="python"
-      width="40"
-      height="40"/>
-  </a>
+🧬 Biotechnology & Research
 
-  <a href="https://www.microsoft.com/en/microsoft-365" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
-      alt="ms office"
-      width="40"
-      height="40"/>
-  </a>
+- Biotechnology and Life Sciences
+- Research & Development
+- Scientific Data Interpretation
+- Research Documentation
+- Healthcare and Diagnostics
+- Scientific Data Analysis
 
-</p>
+📊 Data Analytics & Technical Skills
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white)
+Category| Tools & Skills
+Programming| Python
+Database| SQL
+Data Analysis| Excel, Pandas, NumPy
+Visualization| Power BI, Matplotlib, Seaborn
+Machine Learning| Scikit-learn
+Forecasting| Time Series, Prophet
+Workflow| KNIME
 
-## 📊 Most Used Languages:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ritugoel220223&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+---
 
-## 📈 GitHub Stats:
-<p>
-  <img align="center"
-       src="https://github-readme-stats.vercel.app/api?username=Ritugoel220223&show_icons=true&locale=en"
-       alt="Ritu" />
-</p>
+🚀 Featured Projects
 
-## 🔥 GitHub Streak:
-<p>
-  <img align="center"
-       src="https://github-readme-streak-stats.herokuapp.com/?user=Ritugoel220223"
-       alt="Ritu" />
+📊 Data Analytics
+
+- Flight Price Prediction: Analysis and machine learning on approximately 300K records.
+- Credit Score Analysis: Data exploration and predictive modelling.
+- HR Analytics: Employee attrition and satisfaction dashboard.
+- Customer Churn: Customer behaviour and churn analysis.
+- AdventureWorks SQL: Business data analysis using SQL.
+- COVID-19 Forecasting: Time-series analysis using Prophet.
+
+🧪 Biotechnology
+
+- Scientific data analysis
+- Life sciences research datasets
+- Healthcare and diagnostics data exploration
+- Research-oriented data visualization
+
+Detailed project repositories and scientific project work will be added as they are prepared.
+
+---
+
+🎓 Education
+
+- MSc Biotechnology – Banasthali Vidyapith (2017–2019)
+- Diploma in Pharmacy – CBS College of Pharmacy (2021–2023)
+- Data Analytics Certification – Intellipaat (2023–2024)
+
+💼 Professional Experience
+
+- Technical Assistant – R&D: J. Mitra & Co. Pvt. Ltd. (September 2019 – November 2022)
+- Data Analyst Intern: Intellipaat (December 2024 – December 2025)
+
+---
+
+🌱 Currently Learning
+
+- Advanced SQL and Python
+- Power BI dashboards and reporting
+- Scientific data analysis
+- Healthcare and life sciences analytics
+
+---
+
+🤝 Let's Connect
+
+- LinkedIn: https://LinkedIn.com/in/ritu-goel220223
+- Email: ritugarg331@gmail.com
+- Location: Pune, Maharashtra, India
+
+---
+
+<p align="center">
+  <i>Bridging Biotechnology and Data Analytics through research, technology and continuous learning.</i>
 </p>
